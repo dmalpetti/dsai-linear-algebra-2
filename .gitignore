@@ -1,11 +1,10 @@
 # Notebooks of the chapters not published yet: remove a line to publish that chapter
-Chapter 2 - *
-Chapter 3 - *
-Chapter 4 - *
+5.* - *
 
 # Python and Jupyter
 __pycache__/
 .ipynb_checkpoints/
+media/
 
 # macOS and Dropbox
 .DS_Store

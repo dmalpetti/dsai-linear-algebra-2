@@ -5,7 +5,7 @@ Created on Fri Jan 13 14:21:12 2023
 @author: dmalpetti
 """
 
-from sympy import Matrix, symbols, factor, pprint, I, eye, exp, Rational
+from sympy import Matrix, symbols, factor, pprint, I, eye, exp, Rational, sqrt
 
 
 #### Initialization 
